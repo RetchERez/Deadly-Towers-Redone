@@ -28,7 +28,7 @@ Comes in two versions with the same gameplay:
 - Sword shots fly 50% faster
 - The first two swords hit slightly harder
 - Tough enemies have less health, some only a quarter, and the hardest hits do less damage
-- Enemies move more steadily: they hold a direction instead of shaking back and forth
+- Enemies move steadily: they hold a direction instead of shaking back and forth
 - The beasts waiting beside three outdoor doors no longer kill a new hero in one or two touches
 - The status screen shows your current password
 - The Red Necklace works: it heals you and raises defense for a while (it did nothing before)
@@ -62,8 +62,8 @@ Use a BPS patcher (Floating IPS or ROM Patcher JS) on your own clean copy of Dea
 
 | Patched ROM | CRC32 | SHA-256 |
 |---|---|---|
-| Original Music | 47D2545D | a9926297e3d1d854b3ec131d4f814aaf4825f0eccac18fd5570343d71d066580 |
-| Revised Music | 13AE0C8E | e630d494db24b4437f13e3dc07d80d36a6242b66364cfa4212393a5956d1b4d5 |
+| Original Music | 09A26FE4 | bfa68466051715982479b8c5a950154ecd233ed966a489314fd773319733e761 |
+| Revised Music | 5DDE3737 | 68ecc9f94e473fee95f45f2da19d2fcaffb998dc93ac43c7f1d6a5d92b46a041 |
 
 ## Testing and known limits
 
