@@ -14,23 +14,25 @@ Comes in two versions with the same gameplay:
 <p>
 <img src="screenshots/v1.0/01_title.png" width="248"> <img src="screenshots/v1.0/02_tower.png" width="248"> <img src="screenshots/v1.0/03_tower_blue.png" width="248">
 <img src="screenshots/v1.0/04_tower_purple.png" width="248"> <img src="screenshots/v1.0/05_visible_passage.png" width="248"> <img src="screenshots/v1.0/06_tower_orange.png" width="248">
-<img src="screenshots/v1.0/07_status_password.png" width="248">
+<img src="screenshots/v1.0/07_status_password.png" width="248"> <img src="screenshots/v1.0/08_zone_entrance.png" width="248">
 </p>
 
 ## Features
 
 - Falling costs 5 HP and puts you back in the room instead of killing you
-- Press Start on the GAME OVER screen to continue right away for 25% of your maximum HP, never below 100; waiting for the title screen and continuing there costs nothing, as in the original
+- Press Start on the GAME OVER screen to continue right away at no cost: you keep your maximum HP, Ludder, items and bells, and return with 100 HP
 - Maximum HP starts at 150 (was 100); a new game still begins with 100 HP
 - About 1 second of safety after a hit (was half a second), plus a short moment of safety when you enter a room
 - Knockback is about half as far and pushes you away from what hit you
 - Sword shots fly 50% faster
 - The first two swords hit slightly harder
 - Tough enemies have less health, some only a quarter, and the hardest hits do less damage
+- The beasts waiting beside three outdoor doors no longer kill a new hero in one or two touches
 - The status screen shows your current password
 - The Red Necklace works: it heals you and raises defense for a while (it did nothing before)
 - The Blue Scroll always takes you to the same place in a Parallel Zone instead of a random one
-- Hidden passages have a small arch you can see
+- Parallel Zone entrances and secret floor passages, invisible in the original, are marked with a dark grate
+- Hidden tower passages have a small arch you can see
 - Music keeps playing through a door when the next room uses the same song
 - Fixed the broken wing on flying enemies, a bug in the original game
 
@@ -57,8 +59,8 @@ Use a BPS patcher (Floating IPS or ROM Patcher JS) on your own clean copy of Dea
 
 | Patched ROM | CRC32 | SHA-256 |
 |---|---|---|
-| Original Music | A8A29B14 | 62c8786632b240230f10dab2f8807840016b91e23855bdc5bcd9fe4fedb87b94 |
-| Revised Music | FCDEC3C7 | 503f6b2d724b4e3ef7d5c04f2419f6f03421b4e38b00228e5c42b226d582c98e |
+| Original Music | 12C4F589 | d4663b81d856ec8660989995af8021becc006faec32b3d72304fe411221f7db0 |
+| Revised Music | 46B8AD5A | 7b0a5db5e9067ae15ac957eb993fff09adf43f98e41ce21ff7e76125956a93ec |
 
 ## Testing and known limits
 
